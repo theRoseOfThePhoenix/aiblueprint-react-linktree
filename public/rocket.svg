@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd1e2"/>
+      <stop offset="100%" stop-color="#97dde8"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="45%" stop-color="#ffd1e2"/>
+      <stop offset="100%" stop-color="#97dde8"/>
+    </linearGradient>
+  </defs>
+  <!-- Background for better contrast in tabs -->
+  <rect x="0" y="0" width="64" height="64" rx="12" fill="#082026"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="11.5" fill="none" stroke="#97dde8" stroke-opacity="0.35"/>
+
+  <g fill="none" fill-rule="evenodd">
+    <path d="M10 54c4-10 12-12 12-12l10 10s-2 8-12 12c-4-2-8-6-10-10Z" fill="url(#flame)"/>
+    <path d="M28 40 24 36c0 0 2-8 10-16 8-8 16-10 16-10s-2 8-10 16-16 10-16 10Z" fill="url(#g1)" stroke="#082026" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="42" cy="18" r="4" fill="#082026" opacity=".15"/>
+    <circle cx="42" cy="18" r="2.5" fill="#fff" opacity=".8"/>
+    <path d="M22 38 10 26c0 0 4-6 10-10l12 12c-4 6-10 10-10 10Z" fill="#082026" opacity=".2"/>
+  </g>
+</svg>
+
